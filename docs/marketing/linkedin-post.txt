@@ -1,0 +1,39 @@
+Most students in Pakistan study from English textbooks, but many understand difficult concepts best in Urdu.
+
+What if your own notes could explain themselves in the language you think in? 🚀
+
+Introducing StudyBridge AI: learn without language barriers.
+
+StudyBridge AI is an AI study assistant I've built for the Build Your First AI App 2026 hackathon on Devpost. You upload your own study material and it turns it into an interactive study session.
+
+What it does:
+
+📚 Reads PDF, DOCX and TXT notes right in the browser
+🤖 Answers questions from your document, with page citations and quotes checked word-for-word
+🌐 Explains in English, Urdu (اردو) or Roman Urdu, at three levels of detail
+📝 Writes summaries, key takeaways and revision notes
+🎯 Builds quizzes with instant scoring and explanations
+🧠 Generates flashcards for revision
+📅 Creates a day-by-day study plan up to your exam date
+
+It also says clearly when a question isn't covered by your notes, instead of guessing.
+
+Built with:
+• Next.js and TypeScript
+• Google Gemini API
+• Vercel
+
+How it was made: this is an AI-assisted build. Much of the code was written with Anthropic's Claude, and Google Gemini powers the app's AI features. It's an independent hackathon project, not sponsored or endorsed by Google, Anthropic or Devpost, and the submission is still being finalised.
+
+The project explores how AI can make education more accessible and practical, and how AI-assisted development can take a concept to a working, deployed app.
+
+🔗 Try it: https://studybridge-ai-ten.vercel.app/
+🎥 2-minute demo: https://youtu.be/P8kwl0AINpk
+💻 Source code: https://github.com/kmt9967/studybridge-ai
+🏆 Devpost: https://devpost.com/software/studybridge-ai-tpxikq
+
+I'd love feedback from students, teachers and developers working on AI in education. What would make a tool like this genuinely useful for you?
+
+Built under Teqprotech.
+
+#StudyBridgeAI #ArtificialIntelligence #EdTech #GenerativeAI #GeminiAI #ClaudeAI #Hackathon #NextJS #Pakistan

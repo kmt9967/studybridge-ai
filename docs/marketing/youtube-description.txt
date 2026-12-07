@@ -1,0 +1,41 @@
+StudyBridge AI is a multilingual AI study assistant that helps students understand their own study material in English, Urdu (اردو) or Roman Urdu. This video is a real 2-minute walkthrough of the live app.
+
+Upload a PDF, DOCX or TXT file and StudyBridge AI turns it into an interactive study session:
+• AI tutor answers grounded in your document, with page citations and quotes checked word-for-word
+• Explanations in English, Urdu or Roman Urdu, at Beginner, Intermediate or Detailed level
+• Off-topic questions clearly labelled "Not answered by this document"
+• Summaries, key takeaways, a glossary and revision notes
+• Multiple-choice quizzes with instant scoring, explanations and mistake review
+• AI-generated flashcards with progress tracking
+• A day-by-day study plan up to your exam date
+• Responsive design with dark mode
+
+Chapters
+0:00 Dashboard and document upload
+0:19 AI tutor with page citations
+0:31 Urdu, Roman Urdu and off-topic questions
+0:58 Summaries and revision notes
+1:14 Quiz generation and scoring
+1:31 Flashcards
+1:45 Study planner
+
+All AI output in the video is live Google Gemini output. One loading wait in the quiz section is shown at 4x speed and labelled on screen.
+
+Built with Next.js, TypeScript, Tailwind CSS and the Google Gemini API, deployed on Vercel. Documents are read in your browser, and only the passages needed for an answer are sent to the AI.
+
+This project was built for the Build Your First AI App 2026 hackathon on Devpost, using AI-assisted software development with Anthropic Claude. It is an independent project, not sponsored or endorsed by Google, Anthropic or Devpost.
+
+Try StudyBridge AI:
+https://studybridge-ai-ten.vercel.app/
+
+Devpost project:
+https://devpost.com/software/studybridge-ai-tpxikq
+
+GitHub repository:
+https://github.com/kmt9967/studybridge-ai
+
+Developed under Teqprotech by Khawaja Muhammad Talal, with AI-assisted implementation.
+
+Subscribe to Teqprotech for more AI applications, software development projects, automation solutions and technology demonstrations.
+
+#StudyBridgeAI #ArtificialIntelligence #Hackathon #EdTech #GeminiAI

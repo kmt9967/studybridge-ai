@@ -12,12 +12,15 @@
 | Image gallery | 12 images with captions, in this order: cover, dashboard, tutor (English), tutor (Urdu), tutor (Roman Urdu), summary, quiz results, flashcard, planner, documents, mobile, dark mode. Source files are in `docs/screenshots/` and `docs/brand/`. |
 | Built with | next.js, typescript, react, tailwindcss, google-gemini, pdf.js, mammoth, zod, vercel |
 | Try it out | https://studybridge-ai-ten.vercel.app · https://github.com/kmt9967/studybridge-ai |
-| Video demo link | _empty._ A local recording `docs/StudyBridge-AI-demo.mp4` is ready; upload it to YouTube or Vimeo yourself if you want to use it. The rules accept screenshots instead. |
+| Video demo link | **https://youtu.be/P8kwl0AINpk**, saved 7 Dec 2026. Public on Teqprotech; embedded at the top of the public gallery. |
 | About the project | below (also in `docs/devpost-story.md`). The rendered page was checked: each of the 7 headings appears exactly once, with no empty sections. |
+
+## Status (7 Dec 2026, about 19:50 PKT)
+**DRAFT, not submitted.** Terms box unticked. Team on Devpost: Aqeela Urooj, Talal Khawaja (added by the participant).
 
 ## Items only the participant can complete
 1. **"What we learned"**: the story contains one marked line, *[PARTICIPANT REVIEW: …]*. Replace it with your own sentence(s), or delete it if you confirm the listed lessons.
-2. **"Describe your contribution"** box on the project page (right column, under *Created by*): write in your own words what you did. True examples from the brief: you chose the problem and target users, wrote the product brief, feature list and quality/privacy/honesty requirements, owned the accounts, and reviewed or tested the result. Add anything you changed yourself.
+2. **"Describe your contribution"** box (checked 7 Dec 2026, about 19:50 PKT: still **empty** for both Talal Khawaja and Aqeela Urooj; if you wrote it, it did not save) on the project page (right column, under *Created by*): write in your own words what you did. True examples from the brief: you chose the problem and target users, wrote the product brief, feature list and quality/privacy/honesty requirements, owned the accounts, and reviewed or tested the result. Add anything you changed yourself.
 3. **Eligibility**: the hackathon is for students above the age of majority. Tick the terms box and submit only if this is true.
 
 ---
