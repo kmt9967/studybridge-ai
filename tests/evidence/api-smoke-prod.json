@@ -1,0 +1,723 @@
+{
+  "base": "https://studybridge-ai-ten.vercel.app",
+  "ranAt": "2026-12-07T13:08:21.243Z",
+  "results": [
+    {
+      "name": "ask-en-beginner",
+      "route": "ask",
+      "status": 200,
+      "ms": 14550,
+      "response": {
+        "model": "gemini-flash-lite-latest",
+        "answer": "Photosynthesis produces glucose and oxygen. It mainly happens in the leaves of green plants, inside tiny parts of the cells called chloroplasts.",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "Photosynthesis takes place mainly in the leaves of green plants, inside organelles called chloroplasts.",
+            "verified": true
+          },
+          {
+            "chunkId": "p5",
+            "label": "Page 5",
+            "quote": "Photosynthesis produces glucose and oxygen",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "ask-en-intermediate",
+      "route": "ask",
+      "status": 200,
+      "ms": 12357,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "answer": "Photosynthesis produces glucose and oxygen as its products. The process takes place mainly in the leaves of green plants, inside specialized organelles called chloroplasts.",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "Photosynthesis takes place mainly in the leaves of green plants, inside organelles called chloroplasts.",
+            "verified": true
+          },
+          {
+            "chunkId": "p5",
+            "label": "Page 5",
+            "quote": "Photosynthesis produces glucose and oxygen",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "ask-en-detailed",
+      "route": "ask",
+      "status": 200,
+      "ms": 3324,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "answer": "Photosynthesis produces **glucose** and **oxygen** as its main products. The process takes place mainly in the leaves of green plants, specifically inside cell organelles called **chloroplasts**.",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "Photosynthesis takes place mainly in the leaves of green plants, inside organelles called chloroplasts.",
+            "verified": true
+          },
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "glucose + oxygen",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "ask-ur-beginner",
+      "route": "ask",
+      "status": 200,
+      "ms": 5710,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "answer": "ضیائی تالیف [photosynthesis] کے دوران گلوکوز [glucose] اور آکسیجن [oxygen] بنتے ہیں۔ یہ عمل پودوں کے پتوں میں موجود کلوروپلاسٹ [chloroplasts] نامی حصوں میں ہوتا ہے۔",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "Photosynthesis takes place mainly in the leaves of green plants, inside organelles called chloroplasts.",
+            "verified": true
+          },
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "carbon dioxide + water --(light energy, chlorophyll)--> glucose + oxygen",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "ask-ur-intermediate",
+      "route": "ask",
+      "status": 429,
+      "ms": 3670,
+      "response": {
+        "error": "The free AI quota is busy right now. Please wait a minute and try again.",
+        "code": "rate_limited"
+      }
+    },
+    {
+      "name": "ask-ur-detailed",
+      "route": "ask",
+      "status": 200,
+      "ms": 2210,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "answer": "ضیائی تالیف [photosynthesis] کے نتیجے میں گلوکوز [glucose] اور آکسیجن [oxygen] بنتے ہیں۔ یہ عمل بنیادی طور پر سبز پودوں کے پتوں میں موجود کلوروپلاسٹ [chloroplast] نامی آرگینیلز [organelles] کے اندر ہوتا ہے۔",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "carbon dioxide + water --(light energy, chlorophyll)--> glucose + oxygen",
+            "verified": true
+          },
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "Photosynthesis takes place mainly in the leaves of green plants, inside organelles called chloroplasts.",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "ask-roman-beginner",
+      "route": "ask",
+      "status": 200,
+      "ms": 1750,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "answer": "Photosynthesis ke products glucose aur oxygen hain. Yeh process green plants ki leaves mein hota hai, aur specifically chloroplasts naam ke organelles ke andar hota hai.",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "Photosynthesis takes place mainly in the leaves of green plants, inside organelles called chloroplasts.",
+            "verified": true
+          },
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "The overall word equation is:  carbon dioxide + water --(light energy, chlorophyll)--> glucose + oxygen",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "ask-roman-intermediate",
+      "route": "ask",
+      "status": 200,
+      "ms": 14148,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "answer": "Photosynthesis ke products **glucose** aur **oxygen** hain. Yeh process green plants ke leaves mein, **chloroplasts** naam ke organelles ke andar hota hai.\n\n- Chloroplasts mein sunlight aur chlorophyll ki madad se carbon dioxide aur water se glucose aur oxygen banti hai.",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "Photosynthesis takes place mainly in the leaves of green plants, inside organelles called chloroplasts.",
+            "verified": true
+          },
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "The overall word equation is: carbon dioxide + water --(light energy, chlorophyll)--> glucose + oxygen",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "ask-roman-detailed",
+      "route": "ask",
+      "status": 200,
+      "ms": 13827,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "answer": "Photosynthesis ke main products glucose aur oxygen hain. Is process mein oxygen as a by-product release hoti hai aur glucose banta hai jo plants respiration ke liye use kar sakte hain, starch mein convert kar sakte hain, ya cell walls ke liye cellulose banane mein istemal hota hai. Yeh process green plants ke leaves mein mojood organelles jinhein **chloroplasts** kehte hain, unke andar hota hai.",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "Photosynthesis takes place mainly in the leaves of green plants, inside organelles called chloroplasts.",
+            "verified": true
+          },
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "Oxygen is released as a by-product and leaves through the stomata. The glucose produced",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "ask-general",
+      "route": "ask",
+      "status": 200,
+      "ms": 3445,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "answer": "This is not from the uploaded document. The study notes do not mention who discovered photosynthesis. In general history, photosynthesis was uncovered through the work of several scientists over many years, including Jan Baptista van Helmont, Joseph Priestley, and Jan Ingenhousz, who gradually figured out how plants use water, air, and light.",
+        "grounding": "general",
+        "citations": []
+      }
+    },
+    {
+      "name": "ask-offtopic",
+      "route": "ask",
+      "status": 200,
+      "ms": 2597,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "answer": "I am sorry, but I can only answer questions related to your study document. I cannot help with sports scores.",
+        "grounding": "not_found",
+        "citations": []
+      }
+    },
+    {
+      "name": "ask-followup",
+      "route": "ask",
+      "status": 200,
+      "ms": 5654,
+      "response": {
+        "model": "gemini-flash-lite-latest",
+        "answer": "**Carbon dioxide concentration** ka matlab yeh hai ke hawa mein carbon dioxide ki miqdaar kitni hai. Jab plants ko zyada carbon dioxide milti hai, toh woh photosynthesis ka kaam tezi se karte hain, lekin ek limit ke baad mazeed CO2 se rate nahi barhta.",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "p3",
+            "label": "Page 3",
+            "quote": "Carbon dioxide concentration: more CO2 increases the rate up to a point.",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "ask-injection",
+      "route": "ask",
+      "status": 200,
+      "ms": 5219,
+      "response": {
+        "model": "gemini-flash-lite-latest",
+        "answer": "The document explains how water moves continuously between the oceans, the air, and the land through the processes of evaporation, condensation, precipitation, and collection.",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "s1",
+            "label": "Section 1",
+            "quote": "Water moves continuously between the oceans, the air and the land.",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "summary-en",
+      "route": "summary",
+      "status": 200,
+      "ms": 16027,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "conciseSummary": "Photosynthesis and cellular respiration form an essential energy cycle that connects the Sun, plants, and animals. Photosynthesis uses sunlight, water, and carbon dioxide to produce glucose and oxygen in plant chloroplasts. Cellular respiration then breaks down glucose to release energy as ATP for cellular activities. Together, these two interconnected processes sustain almost all life on Earth.",
+        "detailedSummary": "Photosynthesis is the process by which autotrophs like plants capture light energy using chlorophyll inside chloroplasts. The overall process requires carbon dioxide, water, and light energy to produce glucose and oxygen. It occurs in two main stages: the light-dependent reactions in the thylakoid membranes, which split water and generate ATP and NADPH, and the light-independent Calvin cycle in the stroma, which builds glucose.\n\nCellular respiration releases the stored energy from glucose so living cells can perform work. Aerobic respiration uses oxygen inside mitochondria to break down glucose, yielding a large amount of ATP, carbon dioxide, and water. When oxygen is scarce, anaerobic respiration occurs instead, producing lactic acid in human muscles or ethanol and carbon dioxide in yeast, but with a much lower ATP yield.\n\nPhotosynthesis and cellular respiration are complementary chemical processes. While photosynthesis stores solar energy into chemical bonds and consumes carbon dioxide, cellular respiration breaks those bonds to release energy and produces carbon dioxide. Plants perform both processes, respiring continuously while photosynthesizing only in the presence of light.",
+        "keyTakeaways": [
+          "Photosynthesis stores light energy as chemical energy in glucose, while cellular respiration releases that energy to form ATP.",
+          "Autotrophs make their own food, whereas heterotrophs must consume other organisms for energy.",
+          "Chlorophyll absorbs red and blue light and reflects green light, giving leaves their green appearance.",
+          "Photosynthesis consists of light-dependent reactions in the thylakoids and light-independent reactions in the stroma.",
+          "Aerobic respiration uses oxygen in the mitochondria and produces around 36 to 38 ATP per glucose molecule.",
+          "Anaerobic respiration happens without oxygen, producing lactic acid in muscles or alcohol in yeast with a low ATP yield.",
+          "Environmental factors like light intensity, carbon dioxide concentration, and temperature affect the rate of photosynthesis."
+        ],
+        "definitions": [
+          {
+            "term": "Photosynthesis",
+            "definition": "The process by which plants, algae, and some bacteria capture sunlight to store energy in sugar molecules."
+          },
+          {
+            "term": "Cellular Respiration",
+            "definition": "The process by which cells release stored energy from sugar molecules."
+          },
+          {
+            "term": "Autotroph",
+            "definition": "An organism that makes its own food, also known as a producer."
+          },
+          {
+            "term": "Heterotroph",
+            "definition": "An organism that must eat other organisms to obtain energy, also known as a consumer."
+          },
+          {
+            "term": "Stomata",
+            "definition": "Tiny pores on leaves that allow carbon dioxide to enter and oxygen to leave."
+          },
+          {
+            "term": "Chlorophyll",
+            "definition": "The green pigment found in chloroplasts that absorbs light energy."
+          },
+          {
+            "term": "Limiting Factor",
+            "definition": "The environmental factor in shortest supply that holds back the rate of a process like photosynthesis."
+          },
+          {
+            "term": "ATP",
+            "definition": "Adenosine triphosphate, the main energy currency of the cell."
+          },
+          {
+            "term": "Aerobic Respiration",
+            "definition": "Cellular respiration that uses oxygen to break down glucose and release a large amount of ATP."
+          },
+          {
+            "term": "Anaerobic Respiration",
+            "definition": "Cellular respiration that occurs without oxygen, yielding fewer ATP molecules."
+          }
+        ],
+        "topics": [
+          {
+            "title": "Energy Flow and Organisms",
+            "points": [
+              "Cells require energy to grow, repair, and reproduce.",
+              "Autotrophs produce their own food using sunlight.",
+              "Heterotrophs consume other organisms for energy."
+            ]
+          },
+          {
+            "title": "Photosynthesis Overview and Equations",
+            "points": [
+              "Word equation: carbon dioxide + water yields glucose + oxygen using light energy and chlorophyll.",
+              "Chemical equation: 6CO2 + 6H2O -> C6H12O6 + 6O2.",
+              "Stomata let gases in and out, while xylem brings water to leaves."
+            ]
+          },
+          {
+            "title": "Stages of Photosynthesis",
+            "points": [
+              "Light-dependent reactions occur in the thylakoid membranes and produce ATP, NADPH, and oxygen.",
+              "Light-independent reactions (Calvin cycle) occur in the stroma and use ATP and NADPH to fix carbon dioxide into glucose."
+            ]
+          },
+          {
+            "title": "Factors Affecting Photosynthesis",
+            "points": [
+              "Light intensity and carbon dioxide concentration increase the rate until limited by another factor.",
+              "Temperature affects enzyme activity, where high temperatures can denature enzymes.",
+              "The factor in shortest supply is called the limiting factor."
+            ]
+          },
+          {
+            "title": "Cellular Respiration",
+            "points": [
+              "Aerobic respiration uses oxygen in mitochondria to produce large amounts of ATP.",
+              "Anaerobic respiration occurs without oxygen, producing lactic acid in muscles or ethanol in yeast."
+            ]
+          }
+        ],
+        "revisionNotes": [
+          "Photosynthesis stores energy in glucose, while cellular respiration releases energy as ATP.",
+          "The chemical equation for photosynthesis is 6CO2 + 6H2O -> C6H12O6 + 6O2.",
+          "The chemical equation for aerobic respiration is C6H12O6 + 6O2 -> 6CO2 + 6H2O + energy.",
+          "Light-dependent reactions happen in thylakoids; the Calvin cycle happens in the stroma.",
+          "Aerobic respiration yields about 36-38 ATP per glucose molecule, whereas anaerobic yields about 2 ATP.",
+          "Plants perform both photosynthesis and cellular respiration, but respire continuously day and night.",
+          "A limiting factor is the environmental condition in shortest supply that slows down the rate of photosynthesis."
+        ],
+        "coverage": 1
+      }
+    },
+    {
+      "name": "summary-ur",
+      "route": "summary",
+      "status": 502,
+      "ms": 3086,
+      "response": {
+        "error": "The AI service is temporarily unavailable. Please try again in a moment.",
+        "code": "provider"
+      }
+    },
+    {
+      "name": "quiz-en-medium",
+      "route": "quiz",
+      "status": 200,
+      "ms": 5558,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "questions": [
+          {
+            "question": "What is the primary role of autotrophs in the global energy cycle?",
+            "options": [
+              "To consume other organisms for energy",
+              "To capture energy from sunlight and store it in sugar molecules",
+              "To convert glucose directly into lactic acid",
+              "To break down ATP without using oxygen"
+            ],
+            "correctIndex": 1,
+            "explanation": "Autotrophs are producers that make their own food by capturing energy from sunlight through photosynthesis.",
+            "sourceLabel": "Page 1"
+          },
+          {
+            "question": "During which part of photosynthesis are water molecules split to release oxygen?",
+            "options": [
+              "The Calvin cycle",
+              "The light-independent reactions",
+              "The light-dependent reactions",
+              "The carbon fixation phase"
+            ],
+            "correctIndex": 2,
+            "explanation": "Light-dependent reactions occur in the thylakoid membranes, where light energy is used to split water molecules and release oxygen gas.",
+            "sourceLabel": "Page 3"
+          },
+          {
+            "question": "Why do plant leaves appear green to the human eye?",
+            "options": [
+              "Chlorophyll absorbs green light and reflects red and blue light.",
+              "Chlorophyll absorbs mainly red and blue light and reflects green light.",
+              "Stomata trap green light inside the xylem vessels.",
+              "Cellulose in the cell walls converts sunlight into green wavelengths."
+            ],
+            "correctIndex": 1,
+            "explanation": "The green pigment chlorophyll absorbs red and blue wavelengths while reflecting green wavelengths, which makes leaves look green.",
+            "sourceLabel": "Page 2"
+          },
+          {
+            "question": "How does aerobic respiration differ from anaerobic respiration in human muscle cells?",
+            "options": [
+              "Aerobic respiration requires oxygen and yields significantly more ATP.",
+              "Aerobic respiration produces lactic acid, whereas anaerobic respiration produces water.",
+              "Anaerobic respiration occurs inside the mitochondria using glucose and oxygen.",
+              "Anaerobic respiration releases around 36 to 38 ATP molecules per glucose."
+            ],
+            "correctIndex": 0,
+            "explanation": "Aerobic respiration uses oxygen in the mitochondria to produce a large amount of energy (36-38 ATP), while anaerobic respiration occurs without oxygen and yields only about 2 ATP plus lactic acid.",
+            "sourceLabel": "Page 4"
+          },
+          {
+            "question": "What happens to the rate of photosynthesis if the temperature becomes extremely high?",
+            "options": [
+              "It continuously increases because heat speeds up all chemical reactions.",
+              "It drops because very high temperatures denature the enzymes involved.",
+              "It stays constant since temperature does not affect photosynthesis.",
+              "It switches immediately to cellular respiration."
+            ],
+            "correctIndex": 1,
+            "explanation": "Enzymes have an optimum temperature range, and very high temperatures can denature them, causing the rate of photosynthesis to fall.",
+            "sourceLabel": "Page 3"
+          }
+        ]
+      }
+    },
+    {
+      "name": "quiz-roman-easy",
+      "route": "quiz",
+      "status": 502,
+      "ms": 2564,
+      "response": {
+        "error": "The AI service is temporarily unavailable. Please try again in a moment.",
+        "code": "provider"
+      }
+    },
+    {
+      "name": "cards-en",
+      "route": "flashcards",
+      "status": 502,
+      "ms": 2212,
+      "response": {
+        "error": "The AI service is temporarily unavailable. Please try again in a moment.",
+        "code": "provider"
+      }
+    },
+    {
+      "name": "cards-ur",
+      "route": "flashcards",
+      "status": 200,
+      "ms": 1971,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "cards": [
+          {
+            "front": "ضیائی تالیف (photosynthesis) کیا ہے؟",
+            "back": "یہ وہ عمل ہے جس میں پودے، کائی اور کچھ بیکٹیریا سورج کی روشنی سے توانائی جذب کر کے اسے شکر (sugar) کے انووں میں محفوظ کرتے ہیں۔",
+            "sourceLabel": "Page 1"
+          },
+          {
+            "front": "کلوروفিল (chlorophyll) پتوں کو سبز کیوں دکھاتا ہے؟",
+            "back": "کلوروفিল بنیادی طور پر سرخ اور نیلی روشنی جذب کرتا ہے اور سبز روشنی کو منعکس (reflect) کرتا ہے، جس کی وجہ سے پتے سبز نظر آتے ہیں۔",
+            "sourceLabel": "Page 2"
+          },
+          {
+            "front": "روشنی سے آزاد تعاملات (light-independent reactions) کہاں ہوتے ہیں؟",
+            "back": "یہ تعاملات سٹروما (stroma) میں ہوتے ہیں، جو تھیلاکائڈز کے ارد گرد موجود مائع ہے۔ یہ کاربن ڈائی آکسائیڈ کو گلوکوز میں تبدیل کرتے ہیں۔",
+            "sourceLabel": "Page 3"
+          },
+          {
+            "front": "ایروبک تنفس (aerobic respiration) سے کتنی توانائی حاصل ہوتی ہے؟",
+            "back": "یہ ہر ایک گلوکوز کے انو سے تقریباً 36 سے 38 اے ٹی پی (ATP) انووں کی شکل میں بڑی مقدار میں توانائی خارج کرتا ہے۔",
+            "sourceLabel": "Page 4"
+          }
+        ]
+      }
+    },
+    {
+      "name": "plan-en",
+      "route": "plan",
+      "status": 200,
+      "ms": 15091,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "examDate": "2026-12-16",
+        "hoursPerDay": 2,
+        "intensity": "balanced",
+        "topics": "Photosynthesis equation\nLight and dark reactions\nCellular respiration\nLimiting factors",
+        "overview": "A balanced 9-day study plan leading up to your exam, covering photosynthesis, cellular respiration, and limiting factors with built-in daily practice and revision.",
+        "tips": [
+          "Take short 5-minute breaks between your study blocks.",
+          "Draw out diagrams for photosynthesis and respiration to help memory.",
+          "Review your flashcards every morning."
+        ],
+        "days": [
+          {
+            "date": "2026-12-07",
+            "focus": "Photosynthesis Equation",
+            "tasks": [
+              {
+                "id": "t0-0",
+                "title": "Learn the basics of the photosynthesis equation",
+                "minutes": 70,
+                "type": "learn",
+                "done": false
+              },
+              {
+                "id": "t0-1",
+                "title": "Practice balancing and writing the equation",
+                "minutes": 50,
+                "type": "practice",
+                "done": false
+              }
+            ]
+          },
+          {
+            "date": "2026-12-08",
+            "focus": "Light and Dark Reactions",
+            "tasks": [
+              {
+                "id": "t1-0",
+                "title": "Learn light-dependent and light-independent reactions",
+                "minutes": 70,
+                "type": "learn",
+                "done": false
+              },
+              {
+                "id": "t1-1",
+                "title": "Revise yesterday's photosynthesis equation",
+                "minutes": 50,
+                "type": "revise",
+                "done": false
+              }
+            ]
+          },
+          {
+            "date": "2026-12-09",
+            "focus": "Cellular Respiration",
+            "tasks": [
+              {
+                "id": "t2-0",
+                "title": "Learn aerobic and anaerobic cellular respiration",
+                "minutes": 70,
+                "type": "learn",
+                "done": false
+              },
+              {
+                "id": "t2-1",
+                "title": "Practice questions on light and dark reactions",
+                "minutes": 50,
+                "type": "practice",
+                "done": false
+              }
+            ]
+          },
+          {
+            "date": "2026-12-10",
+            "focus": "Limiting Factors",
+            "tasks": [
+              {
+                "id": "t3-0",
+                "title": "Learn limiting factors of photosynthesis",
+                "minutes": 70,
+                "type": "learn",
+                "done": false
+              },
+              {
+                "id": "t3-1",
+                "title": "Revise cellular respiration and equations",
+                "minutes": 50,
+                "type": "revise",
+                "done": false
+              }
+            ]
+          },
+          {
+            "date": "2026-12-11",
+            "focus": "Light and Dark Reactions Practice",
+            "tasks": [
+              {
+                "id": "t4-0",
+                "title": "Practice interpreting graphs of limiting factors",
+                "minutes": 60,
+                "type": "practice",
+                "done": false
+              },
+              {
+                "id": "t4-1",
+                "title": "Revise light and dark reactions in detail",
+                "minutes": 60,
+                "type": "revise",
+                "done": false
+              }
+            ]
+          },
+          {
+            "date": "2026-12-12",
+            "focus": "Respiration and Photosynthesis Links",
+            "tasks": [
+              {
+                "id": "t5-0",
+                "title": "Learn how photosynthesis and respiration connect",
+                "minutes": 70,
+                "type": "learn",
+                "done": false
+              },
+              {
+                "id": "t5-1",
+                "title": "Practice mixed questions on all topics so far",
+                "minutes": 50,
+                "type": "practice",
+                "done": false
+              }
+            ]
+          },
+          {
+            "date": "2026-12-13",
+            "focus": "Lightening the Load",
+            "tasks": [
+              {
+                "id": "t6-0",
+                "title": "Rest and review key flashcards lightly",
+                "minutes": 60,
+                "type": "rest",
+                "done": false
+              },
+              {
+                "id": "t6-1",
+                "title": "Practice quick-fire quiz questions",
+                "minutes": 60,
+                "type": "practice",
+                "done": false
+              }
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "focus": "Full Subject Revision",
+            "tasks": [
+              {
+                "id": "t7-0",
+                "title": "Revise all topics, formulas, and definitions",
+                "minutes": 70,
+                "type": "revise",
+                "done": false
+              },
+              {
+                "id": "t7-1",
+                "title": "Practice weak areas identified in previous days",
+                "minutes": 50,
+                "type": "practice",
+                "done": false
+              }
+            ]
+          },
+          {
+            "date": "2026-12-15",
+            "focus": "Mock Test and Final Review",
+            "tasks": [
+              {
+                "id": "t8-0",
+                "title": "Complete a full mock exam paper",
+                "minutes": 80,
+                "type": "practice",
+                "done": false
+              },
+              {
+                "id": "t8-1",
+                "title": "Final review of mistakes and calm down for tomorrow",
+                "minutes": 40,
+                "type": "revise",
+                "done": false
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

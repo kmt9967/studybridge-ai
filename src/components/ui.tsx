@@ -46,7 +46,7 @@ export function PageHeader({ title, subtitle, icon, actions }: { title: string; 
       <div className="flex items-start gap-3">
         {icon && <div className="mt-0.5 rounded-xl bg-teal-50 p-2.5 text-teal-700 dark:bg-teal-950 dark:text-teal-300">{icon}</div>}
         <div>
-          <h1 className="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">{title}</h1>
+          <h1 className="text-2xl font-extrabold tracking-[-0.01em] text-slate-900 dark:text-white">{title}</h1>
           {subtitle && <p className="mt-1 max-w-2xl text-sm text-slate-600 dark:text-slate-400">{subtitle}</p>}
         </div>
       </div>
@@ -142,7 +142,7 @@ export function Segmented<T extends string>({
 }: {
   value: T;
   onChange: (v: T) => void;
-  options: { value: T; label: string }[];
+  options: { value: T; label: ReactNode }[];
   label: string;
 }) {
   return (

@@ -1,78 +1,68 @@
-# Final handoff: StudyBridge AI (status at 7 Dec 2026, about 09:10 PKT)
+# Final handoff: StudyBridge AI (status at 7 Dec 2026, about 19:00 PKT)
 
-**Status: NOT SUBMITTED. Paused on 3 items that only the participant can do.**
+**Status: submission-ready draft, NOT SUBMITTED.** Three items remain that only the participant can do (section 9).
 The deadline is **Wed 10 Dec 2026, 03:00 PKT**.
 
-## 1. Project
-**StudyBridge AI: Learn Without Language Barriers.** It is an AI study assistant: upload your notes and get grounded Q&A with page citations, summaries and notes, quizzes, flashcards and a study plan, in English, Urdu or Roman Urdu.
-
-## 2. Implemented features
-- **Documents:** PDF, DOCX and TXT, sample lesson, validation, removal.
-- **AI Tutor:** grounding labels, verified quotes, conversation context.
-- **Languages and levels:** 3 languages × 3 levels, with right-to-left Urdu.
-- **Summaries and notes:** six views, Markdown export and print.
-- **Quiz:** count and difficulty settings, scoring, explanations, regeneration, mistake review.
-- **Flashcards:** flip, navigation, progress, known/review, session complete, CSV.
-- **Planner:** editable, with tick, edit, add and delete.
-- **Dashboard:** real local statistics.
-- **Other:** dark mode, mobile layout, About and Privacy page, delete-all-data.
-
-## 3. Links
+## 1. Links
 | | |
 |---|---|
-| Live app | https://studybridge-ai-ten.vercel.app (AI not configured until the key is added) |
+| Live app (live AI working) | https://studybridge-ai-ten.vercel.app |
 | GitHub | https://github.com/kmt9967/studybridge-ai |
-| Devpost draft | https://devpost.com/submit-to/31907-build-your-first-ai-app/manage/submissions/1338701-studybridge-ai/project-overview |
+| Devpost project page | https://devpost.com/software/studybridge-ai-tpxikq |
+| Devpost draft (edit / submit) | https://devpost.com/submit-to/31907-build-your-first-ai-app/manage/submissions/1338701-studybridge-ai/finalization |
 
-## 4. Submission status
-- The **draft** is saved at 3 of 4 steps: title, tagline, full story, built-with tags, demo link and repo link.
-- The gallery, thumbnail and video are not yet added.
-- The terms checkbox was **not ticked** and the project was **not submitted**.
+## 2. AI provider and model
+- **Google Gemini API**, free tier, called server-side only (`src/server/gemini.ts`).
+- **Model chain:** `gemini-3.5-flash-lite` (default) → `gemini-flash-lite-latest` → `gemini-3.8-flash` → `gemini-flash-latest`.
+- In testing, answers came from **gemini-3.5-flash-lite** and **gemini-flash-lite-latest**. The larger Flash models were overloaded or over quota on this free-tier key.
+- The originally configured `gemini-2.5-flash` has been retired by Google and returns 404.
 
-## 5. Eligibility
-**Not verified.** The hackathon is **students only** and requires being above the age of majority. Nothing in the account proves student status, and registration is not proof. Submit only if you are currently a student.
+## 3. Issues found and fixed in this remediation pass
+| Issue | Fix |
+|---|---|
+| Every AI call failed (502): `gemini-2.5-flash` retired (404) | New model chain, plus automatic discovery of available models when one is retired |
+| Free-tier 503 "high demand" / 429 quota errors failed some calls | 60 s per-model cooldown, one server second pass, one browser retry. Final run: 20/20 on the first attempt |
+| Urdu output contained stray Hindi or Bengali letters | Prompt rule, plus word and letter mapping to Urdu script, Indic detection and one regeneration. Re-test clean |
+| Mobile logo rendered without its background (duplicate SVG gradient id) | Unique `useId()` id |
+| Planner form lost its inputs after a reload | Fields default to the saved plan |
+| Devpost story had duplicated and empty headings (the template was prepended to the story) | Whole field replaced with one cohesive story. The rendered page shows the 7 headings once each, with no extra sections |
+| No gallery, thumbnail or real screenshots | Cover image, 12 captioned real screenshots, thumbnail uploaded |
+| Judge onboarding | "How it works" panel on the dashboard, larger Nastaliq "اردو" switch label, clearer loading text |
 
-## 6. AI providers
-- **Runtime:** Google Gemini API (free tier), server-side.
-- **Development:** Anthropic Claude (Claude Code). See `AI_DISCLOSURE.md`.
+## 4. Tests
+See `TEST_REPORT.md`: 26 checks, all passing on production, four of them after a fix. The raw API evidence is in `tests/evidence/api-smoke-final.json` (20/20) and `api-smoke-final-urdu.json` (5/5).
 
-## 7. Tests
-- 13 passed: build, navigation, PDF, DOCX and TXT extraction, invalid files, mobile, API errors, missing key, deployment, secrets.
-- 8 are blocked on the API key: all AI-output tests.
-- Details are in `TEST_REPORT.md`.
+## 5. Presentation materials
+- **Cover / thumbnail:** `docs/brand/cover.png` (1500×1000; source `docs/brand/cover.html`).
+- **Screenshots:** `docs/screenshots/01–16`, all real production screens with live AI output. None show failed requests.
+- **Uploaded to Devpost:** the thumbnail and a 12-image gallery with captions, in order.
+- **Demo video:** see section 7.
 
-## 8. Deployment and costs
-- Vercel Hobby (free), project `studybridge-ai`.
-- **Costs incurred: $0.** No purchases or subscriptions.
+## 6. Repository and deployment
+- **Deployment:** Vercel production (Hobby, $0), deployed with the CLI from the local repo. `/api/status` reports `aiConfigured: true`.
+- **Repository contents:** README with live link, screenshots, install and environment instructions, architecture, AI disclosure, MIT license, test script and evidence. No credentials are committed.
 
-## 9. Blockers you need to resolve
-1. **Gemini API key.**
-   - The `OPENAI_API_KEY` on this PC is invalid (HTTP 401).
-   - My browser-automated attempt to create a new free Gemini key in your Google AI Studio account was blocked by the safety classifier. I cancelled the dialog and created nothing.
-   - **Option A (2 minutes):**
-     1. Open https://aistudio.google.com/apikey and click **Create API key** (free tier, "Default Gemini Project").
-     2. Run: `! cd F:\ClaudeWorkspace\output\studybridge-ai; npx vercel env add GEMINI_API_KEY production --scope teqprotech` and paste the key.
-     3. Also add `GEMINI_API_KEY=...` to `.env.local` for local tests.
-     4. Tell me "key added", and I will redeploy and run all AI tests and screenshots.
-   - **Option B:** allow me to create the key myself (approve the browser action when prompted).
-2. **Eligibility:** confirm that you are a student and above the age of majority.
-3. **Personal sections:** write "What we learned" and "My contribution" in the Devpost story (marked **[PARTICIPANT]**). Ideally, also review or modify some code yourself. The rules require that the project "demonstrate your own contribution and understanding".
+## 7. Demo video
+- **Made:** `docs/StudyBridge-AI-demo.mp4` (2 min 10 s, 1440×900, H.264, 4.9 MB, silent with on-screen captions).
+- It is a real recording of the production app on 7 Dec 2026: dashboard, documents, the tutor in English, Urdu and Roman Urdu, the off-topic label, summary generation, quiz generation and scoring, flashcards, and the planner. All AI output in it is live Gemini output; no error screens appear.
+- **Not uploaded.** Devpost's video field only accepts YouTube or Vimeo links, and publishing to your channel needs your decision. To use it, upload it as Unlisted and paste the link into *Video demo link*.
+- The rules accept screenshots instead of a video, and the gallery already covers every feature.
+- A narrated version can be recorded with `docs/DEMO_SCRIPT.md`.
+
+## 8. Eligibility
+**Not verified.** The hackathon is for **students above the age of majority**. Nothing in the account proves student status.
+
+## 9. What you need to do
+1. **What we learned:** in the Devpost story (Project details), replace the line *[PARTICIPANT REVIEW: …]* with your own sentence(s), or delete it if you agree with the listed lessons.
+2. **Describe your contribution:** on the project page, right column under *Created by*, write in your own words what you did. Ideally, review or change some code yourself first; the rules ask projects to show "your own contribution and understanding".
+3. **Optional video:** upload the demo MP4 (or record your own with `docs/DEMO_SCRIPT.md`) to YouTube as Unlisted, and paste the link into *Video demo link*.
+4. **Submit:** only if you are an eligible student. Open the draft link, tick the terms box and click **Submit project**. Then confirm that Devpost shows the submitted state.
 
 ## 10. Decisions made independently
-- **Stack:** Next.js, TypeScript and Tailwind on Vercel instead of Streamlit, for a polished UI with free hosting.
-- **Provider:** Gemini, the free tier listed in the official Resources page.
-- **Text extraction in the browser,** with no database and localStorage only.
-- **Context selection:** the whole document under 48k characters, otherwise BM25.
-- **Limits:**
-  - plans capped at 21 days;
-  - 25 requests per 10 minutes per IP;
-  - 400 per day per instance;
-  - 10 MB files.
-- **MIT license** under your name. Change it if you prefer.
-- **Commits** are authored with your git identity and carry a `Co-Authored-By: Claude` trailer.
+- Flash-Lite is the default model, because it was the only tier consistently available on the free key. The larger models stay as fallbacks.
+- The demo uses the free tier with no billing. The rate limits (25 per 10 min per visitor, 400 per day per instance) are unchanged.
+- Gallery order and captions, the cover design (a "Powered by Google Gemini" badge as a factual statement), and the story wording were all chosen by me. The story discloses AI-assisted development by Anthropic Claude.
+- The story's "What we learned" lists lessons from the build, not personal claims, plus a marker for your own words.
 
-## 11. Local paths
-- Project: `F:\ClaudeWorkspace\output\studybridge-ai\`
-- Docs:
-  - `HACKATHON_REQUIREMENTS.md`, `PROJECT_PLAN.md`, `ARCHITECTURE.md`, `README.md`, `CHANGELOG.md`;
-  - `AI_DISCLOSURE.md`, `TEST_REPORT.md`, `DEPLOYMENT.md`, `SUBMISSION.md`, this file.
+## 11. Costs
+**$0.** No purchases, subscriptions or paid tiers.

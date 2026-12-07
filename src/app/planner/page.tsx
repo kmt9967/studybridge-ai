@@ -25,11 +25,16 @@ export default function PlannerPage() {
   const today = useLocalDate();
   const tomorrow = useLocalDate(1);
   const inTwoWeeks = useLocalDate(14);
+  // Form fields default to the saved plan's settings (so they survive a reload) until the user edits them.
   const [examDateInput, setExamDate] = useState("");
-  const examDate = examDateInput || inTwoWeeks;
-  const [hours, setHours] = useState(2);
-  const [intensity, setIntensity] = useState<Intensity>("balanced");
-  const [topics, setTopics] = useState("");
+  const savedExam = plan?.examDate && tomorrow && plan.examDate >= tomorrow ? plan.examDate : "";
+  const examDate = examDateInput || savedExam || inTwoWeeks;
+  const [hoursInput, setHours] = useState<number | null>(null);
+  const hours = hoursInput ?? plan?.hoursPerDay ?? 2;
+  const [intensityInput, setIntensity] = useState<Intensity | null>(null);
+  const intensity = intensityInput ?? plan?.intensity ?? "balanced";
+  const [topicsInput, setTopics] = useState<string | null>(null);
+  const topics = topicsInput ?? plan?.topics ?? "";
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 

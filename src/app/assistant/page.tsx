@@ -172,7 +172,7 @@ export default function AssistantPage() {
                   <span className="h-2 w-2 animate-bounce rounded-full bg-teal-500 [animation-delay:-0.1s]" />
                   <span className="h-2 w-2 animate-bounce rounded-full bg-teal-500" />
                 </span>
-                Reading your document…
+                Reading your document and writing an answer… (free-tier AI can take 5–20 seconds)
               </div>
             </div>
           )}

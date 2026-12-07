@@ -40,7 +40,12 @@ flowchart LR
    - a per-instance daily cap (400).
 3. Zod validates the input (`src/server/features.ts`). It limits passages to 80 and 60k characters, and the question to 1,500 characters.
 4. The prompt wraps passages in `<passage id location>` tags inside `<document>`. The system prompt tells the model the document is untrusted data and that it must cite passage IDs with verbatim quotes.
-5. `generateJSON()` (`src/server/gemini.ts`) calls Gemini with `responseMimeType: application/json`. It applies a 55 s timeout and falls back across models on 404, 429 and 5xx. Provider error bodies are never forwarded to the client.
+5. `generateJSON()` (`src/server/gemini.ts`) calls Gemini with `responseMimeType: application/json` and a 55 s overall deadline.
+   - **Model chain:** `gemini-3.5-flash-lite` → `gemini-flash-lite-latest` → `gemini-3.8-flash` → `gemini-flash-latest` (`GEMINI_MODEL` entries go first). The model that last succeeded is tried first.
+   - **Overload (503/429):** the model is put on a 60 s cooldown and the next one is tried. If every model was overloaded and time remains, the server waits 2.5 s and makes one more pass. The browser (`src/lib/api.ts`) also retries transient errors once.
+   - **Retired model (404):** the server calls `GET /v1beta/models` once per instance and appends the available Flash models.
+   - Provider error bodies are logged on the server only, never forwarded to the client. Successful responses carry an `X-AI-Model` header.
+   - **Urdu output:** `src/server/script.ts` maps common Devanagari function words back to Urdu script. If any Indic-script letters remain, the request is regenerated once.
 6. The response is validated and normalised:
    - grounding is one of `document`, `general` or `not_found`;
    - citations must reference real passage IDs, and their quotes are checked for verbatim presence.

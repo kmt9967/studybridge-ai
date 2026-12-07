@@ -1,0 +1,208 @@
+{
+  "base": "https://studybridge-ai-ten.vercel.app",
+  "ranAt": "2026-12-07T13:46:57.257Z",
+  "results": [
+    {
+      "name": "ask-ur-beginner",
+      "route": "ask",
+      "status": 200,
+      "ms": 2698,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "answer": "ضیائی تالیف (photosynthesis) کے نتیجے میں گلوکوز [glucose] اور آکسیجن [oxygen] بنتے ہیں۔ یہ عمل پودوں کے پتوں میں موجود کلوروپلاسٹ [chloroplasts] نامی حصوں میں ہوتا ہے۔",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "Photosynthesis takes place mainly in the leaves of green plants, inside organelles called chloroplasts.",
+            "verified": true
+          },
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "The overall word equation is:  carbon dioxide + water --(light energy, chlorophyll)--> glucose + oxygen",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "ask-ur-intermediate",
+      "route": "ask",
+      "status": 200,
+      "ms": 2984,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "answer": "ضیائی تالیف [photosynthesis] کے نتیجے میں گلوکوز [glucose] اور آکسیجن [oxygen] بنتے ہیں۔ یہ عمل پودوں کے پتوں میں موجود کلوروپلاسٹ [chloroplasts] نامی حصوں میں ہوتا ہے۔",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "Photosynthesis takes place mainly in the leaves of green plants, inside organelles called chloroplasts.",
+            "verified": true
+          },
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "carbon dioxide + water --(light energy, chlorophyll)--> glucose + oxygen",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "ask-ur-detailed",
+      "route": "ask",
+      "status": 200,
+      "ms": 2088,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "answer": "ضیائی تالیف [photosynthesis] کے نتیجے میں گلوکوز [glucose] اور آکسیجن [oxygen] بنتے ہیں، جبکہ یہ عمل بنیادی طور پر سبز پودوں کے پتوں میں موجود کلوروپلاسٹ [chloroplasts] نامی آرگینیلز [organelles] کے اندر ہوتا ہے۔",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "Photosynthesis takes place mainly in the leaves of green plants, inside organelles called chloroplasts",
+            "verified": true
+          },
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "carbon dioxide + water --(light energy, chlorophyll)--> glucose + oxygen",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "summary-ur",
+      "route": "summary",
+      "status": 200,
+      "ms": 8852,
+      "response": {
+        "model": "gemini-flash-lite-latest",
+        "conciseSummary": "یہ نوٹس ضیائی تالیف (photosynthesis) اور خلوی تنفس (cellular respiration) کے بارے میں ہیں۔ ضیائی تالیف میں پودے سورج کی روشنی سے توانائی جمع کرکے گلوکوز بناتے ہیں۔ خلوی تنفس میں تمام خلیات اس ذخیرہ شدہ توانائی کو استعمال کے لیے آزاد کرتے ہیں۔ یہ دونوں عمل مل کر جانداروں کے لیے ایک توانائی کا چکر (energy cycle) بناتے ہیں۔",
+        "detailedSummary": "تمام زندہ خلیات کو بڑھنے اور مرمت کے لیے توانائی کی ضرورت ہوتی ہے۔ پودے خودکار خوراک بنانے والے یعنی آٹوٹراف (autotrophs) کہلاتے ہیں جو ضیائی تالیف (photosynthesis) کے ذریعے سورج کی روشنی سے خوراک تیار کرتے ہیں۔ انسان اور دوسرے جانور ہیٹروٹراف (heterotrophs) ہیں جو خوراک کے لیے دوسروں پر انحصار کرتے ہیں۔\n\nضیائی تالیف پودوں کے پتوں میں کلوروپلاسٹ (chloroplast) کے اندر ہوتی ہے۔ اس عمل میں کاربن ڈائی آکسائیڈ اور پانی، روشنی اور کلوروفیل (chlorophyll) کی مدد سے گلوکوز اور آکسیجن بناتے ہیں۔ اس کے دو مراحل ہیں: روشنی پر منحصر تعاملات (light-dependent reactions) اور روشنی سے آزاد تعاملات یعنی کیلون سائیکل (Calvin cycle)۔\n\nخلوی تنفس (cellular respiration) کے ذریعے خلیات گلوکوز سے توانائی حاصل کرتے ہیں اور اسے اے ٹی پی (ATP) کی شکل میں محفوظ کرتے ہیں۔ فضائی تنفس (aerobic respiration) آکسیجن کا استعمال کرتا ہے اور مائٹوکونڈریا (mitochondria) میں ہوتا ہے۔ جب آکسیجن موجود نہ ہو تو غیراکسیجن تنفس (anaerobic respiration) ہوتا ہے جو پٹھوں میں لیکٹک ایسڈ (lactic acid) پیدا کرتا ہے۔",
+        "keyTakeaways": [
+          "ضیائی تالیف سورج کی توانائی کو گلوکوز میں محفوظ کرتی ہے۔",
+          "خلوی تنفس اس ذخیرہ شدہ توانائی کو اے ٹی پی (ATP) کی صورت میں آزاد کرتا ہے۔",
+          "پودے کاربن ڈائی آکسائیڈ اور پانی جذب کرتے ہیں اور آکسیجن خارج کرتے ہیں۔",
+          "فضائی تنفس میں آکسیجن استعمال ہوتی ہے اور زیادہ توانائی ملتی ہے۔",
+          "غیراکسیجن تنفس آکسیجن کے بغیر ہوتا ہے اور کم توانائی دیتا ہے۔",
+          "پودے دن اور رات دونوں وقت تنفس (respiration) کرتے ہیں۔"
+        ],
+        "definitions": [
+          {
+            "term": "ضیائی تالیف (Photosynthesis)",
+            "definition": "وہ عمل جس میں پودے سورج کی روشنی، پانی اور کاربن ڈائی آکسائیڈ سے خوراک بناتے ہیں۔"
+          },
+          {
+            "term": "خلوی تنفس (Cellular Respiration)",
+            "definition": "وہ عمل جس کے ذریعے خلیات گلوکوز سے توانائی خارج کرتے ہیں۔"
+          },
+          {
+            "term": "آٹوٹراف (Autotrophs)",
+            "definition": "وہ جاندار جو سورج کی روشنی سے اپنی خوراک خود بناتے ہیں۔"
+          },
+          {
+            "term": "ہیٹروٹراف (Heterotrophs)",
+            "definition": "وہ جاندار جو اپنی توانائی کے لیے دوسرے جانداروں کو کھاتے ہیں۔"
+          },
+          {
+            "term": "کلوروفیل (Chlorophyll)",
+            "definition": "پتوں میں پایا جانے والا سبز مادہ جو روشنی جذب کرتا ہے۔"
+          },
+          {
+            "term": "اے ٹی پی (ATP)",
+            "definition": "خلیے کی توانائی کی کرنسی جو توانائی ذخیرہ کرتی ہے۔"
+          },
+          {
+            "term": "محدود کرنے والا عامل (Limiting Factor)",
+            "definition": "وہ چیز جس کی کمی کی وجہ سے کسی عمل کی رفتار رک جاتی ہے۔"
+          },
+          {
+            "term": "اسٹومیٹا (Stomata)",
+            "definition": "پتوں پر موجود چھوٹے سوراخ جہاں سے گیسوں کا تبادلہ ہوتا ہے۔"
+          }
+        ],
+        "topics": [
+          {
+            "title": "توانائی کا چکر اور جاندار",
+            "points": [
+              "تمام خلیات کو زندہ رہنے کے لیے توانائی کی ضرورت ہوتی ہے۔",
+              "آٹوٹراف (autotrophs) اپنے لیے خوراک خود بناتے ہیں۔",
+              "ہیٹروٹراف (heterotrophs) خوراک کے لیے دوسروں پر انحصار کرتے ہیں۔"
+            ]
+          },
+          {
+            "title": "ضیائی تالیف کا عمل",
+            "points": [
+              "یہ کلوروپلاسٹ (chloroplast) کے اندر ہوتا ہے۔",
+              "اس کا مساوات: کاربن ڈائی آکسائیڈ جمع پانی سے گلوکوز اور آکسیجن بنتی ہے۔",
+              "اس کے دو اہم مراحل ہیں: روشنی پر منحصر تعاملات اور کیلون سائیکل۔"
+            ]
+          },
+          {
+            "title": "ضیائی تالیف کو متاثر کرنے والے عوامل",
+            "points": [
+              "روشنی کی شدت (light intensity) عمل کو تیز کرتی ہے۔",
+              "مناسب درجہ حرارت (temperature) پر انزائمز اچھے سے کام کرتے ہیں۔",
+              "محدود کرنے والا عامل (limiting factor) عمل کی رفتار کو سست کر سکتا ہے۔"
+            ]
+          },
+          {
+            "title": "خلوی تنفس اور اس کی اقسام",
+            "points": [
+              "یہ مائٹوکونڈریا (mitochondria) میں ہوتا ہے۔",
+              "فضائی تنفس (aerobic respiration) میں آکسیجن استعمال ہوتی ہے اور زیادہ اے ٹی پی ملتی ہے۔",
+              "غیراکسیجن تنفس (anaerobic respiration) میں آکسیجن نہیں ہوتی اور لیکٹک ایسڈ بنتا ہے۔"
+            ]
+          }
+        ],
+        "revisionNotes": [
+          "ضیائی تالیف کا کیمیائی مساوات یاد رکھیں: 6CO2 + 6H2O -> C6H12O6 + 6O2۔",
+          "ضیائی تالیف کلوروپلاسٹ میں ہوتی ہے اور تنفس مائٹوکونڈریا میں ہوتا ہے۔",
+          "پتے سبز کیوں ہوتے ہیں؟ کیونکہ کلوروفیل سبز رنگ منعکس (reflect) کرتا ہے۔",
+          "فضائی تنفس میں زیادہ اے ٹی پی (36 سے 38) بنتی ہے۔",
+          "ورزش کے دوران پٹھوں میں لیکٹک ایسڈ بننے سے تھکن ہوتی ہے۔",
+          "پودے دن اور رات دونوں وقت تنفس کرتے ہیں، صرف دن میں ضیائی تالیف زیادہ ہوتی ہے۔"
+        ],
+        "coverage": 1
+      }
+    },
+    {
+      "name": "cards-ur",
+      "route": "flashcards",
+      "status": 200,
+      "ms": 2376,
+      "response": {
+        "model": "gemini-flash-lite-latest",
+        "cards": [
+          {
+            "front": "ضیائی تالیف (photosynthesis) کیا ہے؟",
+            "back": "پودے، کائی (algae) اور کچھ بیکٹیریا سورج کی روشنی سے توانائی جذب کر کے اسے شوگر کے سالمات میں ذخیرہ کرتے ہیں۔",
+            "sourceLabel": "Page 1"
+          },
+          {
+            "front": "کلوروفل (chlorophyll) پتوں کو سبز کیوں دکھاتا ہے؟",
+            "back": "کلوروفل بنیادی طور پر سرخ اور نیلی روشنی جذب کرتا ہے اور سبز روشنی کو منعکس (reflect) کرتا ہے۔",
+            "sourceLabel": "Page 2"
+          },
+          {
+            "front": "روشنی سے آزاد ردعمل (light-independent reactions) کہاں ہوتا ہے؟",
+            "back": "یہ تھیلاکائڈز کے ارد گرد موجود مائع یعنی اسٹروما (stroma) میں ہوتا ہے۔",
+            "sourceLabel": "Page 3"
+          },
+          {
+            "front": "ایروبک ریسپریشن (aerobic respiration) سے کتنے اے ٹی پی (ATP) بنتے ہیں؟",
+            "back": "گلوکوز کے ہر سالمے (molecule) کے لیے تقریباً چھتیس سے اڑتیس اے ٹی پی (36-38 ATP) مالیکیولز بنتے ہیں۔",
+            "sourceLabel": "Page 4"
+          }
+        ]
+      }
+    }
+  ]
+}

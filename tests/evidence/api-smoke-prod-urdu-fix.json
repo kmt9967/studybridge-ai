@@ -1,0 +1,122 @@
+{
+  "base": "https://studybridge-ai-ten.vercel.app",
+  "ranAt": "2026-12-07T13:21:45.630Z",
+  "results": [
+    {
+      "name": "ask-ur-beginner",
+      "route": "ask",
+      "status": 200,
+      "ms": 22165,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "answer": "ضیائی تالیف [photosynthesis] کے دوران بننے والی اشیاء یعنی پروڈکٹس (products) گلوکوز (glucose) اور آکسیجن (oxygen) ہیں۔ یہ عمل زیادہ تر پودوں کے پتوں میں موجود کلوروپلاسٹ [chloroplasts] نامی حصوں میں ہوتا ہے۔",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "Photosynthesis takes place mainly in the leaves of green plants, inside organelles called chloroplasts",
+            "verified": true
+          },
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "The overall word equation is:  carbon dioxide + water --(light energy, chlorophyll)--> glucose + oxygen",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "ask-ur-intermediate",
+      "route": "ask",
+      "status": 200,
+      "ms": 6257,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "answer": "ضیائی تالیف [photosynthesis] کے نتیجے میں گلوکوز (glucose) اور آکسیجن (oxygen) بنتی ہیں۔ یہ عمل بنیادی طور پر پودوں کے پتوں میں موجود کلوروپلاسٹ (chloroplasts) نامی آرگینیلز [organelles] کے اندر ہوتا ہے۔\n\n- **گلوکوز اور آکسیجن**: یہ اس عمل کی اہم مصنوعات ہیں، جن میں آکسیجن بطور بائی پروڈکٹ خارج ہوتی ہے۔\n- **کلوروپلاسٹ**: یہ سبز پودوں کے خلیات میں پائے جانے والے خلیے کے حصے ہیں جہاں یہ عمل انجام پاتا ہے۔",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "Photosynthesis takes place mainly in the leaves of green plants, inside organelles called chloroplasts.",
+            "verified": true
+          },
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "carbon dioxide + water --(light energy, chlorophyll)--> glucose + oxygen",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "ask-ur-detailed",
+      "route": "ask",
+      "status": 200,
+      "ms": 6863,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "answer": "ضیائی تالیف (photosynthesis) کے دوران گلوکوز (glucose) اور آکسیجن (oxygen) بنتے ہیں۔ یہ عمل بنیادی طور پر پودوں کے پتوں میں موجود کلوروپلاسٹ (chloroplast) نامی خلیقوں (organelles) کے اندر ہوتا ہے۔",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "glucose + oxygen",
+            "verified": true
+          },
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "Photosynthesis takes place mainly in the leaves of green plants, inside organelles called chloroplasts.",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "summary-ur",
+      "route": "summary",
+      "status": 429,
+      "ms": 28365,
+      "response": {
+        "error": "The free AI quota is busy right now. Please wait a minute and try again.",
+        "code": "rate_limited"
+      }
+    },
+    {
+      "name": "cards-ur",
+      "route": "flashcards",
+      "status": 200,
+      "ms": 4619,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "cards": [
+          {
+            "front": "ضیائی تالیف (photosynthesis) کیا ہے؟",
+            "back": "پودے، کائی اور کچھ بیکٹیریا سورج کی روشنی سے توانائی حاصل کر کے شکر (sugar) کے سالمات میں ذخیرہ کرتے ہیں۔",
+            "sourceLabel": "Page 1"
+          },
+          {
+            "front": "ضیائی تالیف (photosynthesis) کا متوازن کیمیائی مساوات کیا ہے؟",
+            "back": "6CO2 + 6H2O -> C6H12O6 + 6O2",
+            "sourceLabel": "Page 2"
+          },
+          {
+            "front": "کیلون سائیکل (Calvin cycle) کہاں واقع ہوتا ہے؟",
+            "back": "یہ تھیلاکائڈز (thylakoids) کے ارد گرد موجود مائع حصے یعنی اسٹروما (stroma) میں ہوتا ہے۔",
+            "sourceLabel": "Page 3"
+          },
+          {
+            "front": "ایروبک تنفس (aerobic respiration) سے کتنے اے ٹی پی (ATP) سالمات بنتے ہیں؟",
+            "back": "ہر گلوکوز (glucose) کے سالمے سے تقریباً 36 سے 38 اے ٹی پی (ATP) سالمات بنتے ہیں۔",
+            "sourceLabel": "Page 4"
+          }
+        ]
+      }
+    }
+  ]
+}

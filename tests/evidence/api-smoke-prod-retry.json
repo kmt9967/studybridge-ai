@@ -1,0 +1,234 @@
+{
+  "base": "https://studybridge-ai-ten.vercel.app",
+  "ranAt": "2026-12-07T13:11:08.563Z",
+  "results": [
+    {
+      "name": "ask-ur-intermediate",
+      "route": "ask",
+      "status": 200,
+      "ms": 4364,
+      "response": {
+        "model": "gemini-flash-lite-latest",
+        "answer": "ضیائی تالیف (photosynthesis) کے نتیجے میں گلوکوز [glucose] اور آکسیجن [oxygen] بنتے ہیں۔ یہ عمل پودوں کے پتوں میں موجود کلورোপ্লাسٹ [chloroplasts] نامی خلیقوں (organelles) کے اندر ہوتا ہے۔",
+        "grounding": "document",
+        "citations": [
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "Photosynthesis takes place mainly in the leaves of green plants, inside organelles called chloroplasts.",
+            "verified": true
+          },
+          {
+            "chunkId": "p2",
+            "label": "Page 2",
+            "quote": "glucose + oxygen",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "summary-ur",
+      "route": "summary",
+      "status": 200,
+      "ms": 13794,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "conciseSummary": "یہ دستاویز ضیائی تالیف (photosynthesis) اور خلوی تنفس (cellular respiration) کے بارے में ہے۔ اس میں بتایا گیا ہے کہ کیسے پودے سورج کی روشنی سے خوراک بناتے ہیں اور تمام جاندار اس خوراک سے توانائی حاصل کرتے ہیں۔ یہ دونوں عمل مل کر ایک توانائی کا چکر بناتے ہیں۔",
+        "detailedSummary": "ہر زندہ خلیے کو بڑھنے اور مرمت کے لیے توانائی کی ضرورت ہوتی ہے۔ پودے، کائی اور کچھ بیکٹیریا ضیائی تالیف (photosynthesis) کے ذریعے سورج کی روشنی کو پکڑ کر شکر (sugar) کے سالمات میں ذخیرہ کرتے ہیں۔ یہ عمل پودوں کے پتوں میں موجود سبز رنگ کے مادے کلوروفیل (chlorophyll) کی مدد سے ہوتا ہے جس میں کاربن ڈائی آکسائیڈ اور پانی استعمال ہوتے ہیں اور آکسیجن خارج ہوتی ہے۔ ضیائی تالیف کی دو اہم اقسام ہیں: روشنی پر منحصر ردعمل (light-dependent reactions) اور کیلون سائیکل (Calvin cycle)۔\n\nاس کے مقابلے میں، خلوی تنفس (cellular respiration) وہ عمل ہے جس کے ذریعے تمام جاندار شکر سے توانائی خارج کرتے ہیں تاکہ خلیے اسے استعمال کر سکیں۔ یہ عمل مائٹوکونڈریا (mitochondria) میں ہوتا ہے۔ جب آکسیجن موجود ہو تو اسے ہوائی تنفس (aerobic respiration) کہتے ہیں، جو بہت زیادہ توانائی بناتا ہے۔ آکسیجن کی غیر موجودگی میں غیرا ہوائی تنفس (anaerobic respiration) ہوتا ہے جو پٹھوں میں لیکٹک ایسڈ بناتا ہے۔\n\nضيائی تالیف اور خلوی تنفس ایک دوسرے کے الٹ کام کرتے ہیں۔ ضیائی تالیف توانائی ذخیرہ کرتی ہے اور تنفس توانائی کو خارج کرتی ہے۔ پودے دن کے وقت ضیائی تالیف کرتے ہیں لیکن وہ دن اور رات ہر وقت تنفس بھی کرتے ہیں۔",
+        "keyTakeaways": [
+          "تمام جانداروں کو زندہ رہنے کے لیے توانائی کی ضرورت ہوتی ہے جو بنیادی طور پر سورج سے آتی ہے۔",
+          "ضيائی تالیف (photosynthesis) کے دوران پودے کاربن ڈائی آکسائیڈ اور پانی سے گلوکوز اور آکسیجن بناتے ہیں۔",
+          "کلوروفیل (chlorophyll) پتوں کو سبز رنگ دیتا ہے اور سورج کی روشنی کو جذب کرتا ہے۔",
+          "خلوی تنفس (cellular respiration) گلوکوز کو توڑ کر اے ٹی پی (ATP) کی شکل میں توانائی جاری کرتا ہے۔",
+          "ہوائی تنفس (aerobic respiration) میں آکسیجن استعمال ہوتی ہے اور بہت زیادہ توانائی پیدا ہوتی ہے۔",
+          "غیرا ہوائی تنفس (anaerobic respiration) میں آکسیجن کے بغیر کم توانائی بنتی ہے اور لیکٹک ایسڈ یا ایتھنول پیدا ہوتا ہے۔",
+          "پودے دن کے وقت ضیائی تالیف اور تنفس دونوں کرتے ہیں جبکہ رات کو صرف تنفس کرتے ہیں۔"
+        ],
+        "definitions": [
+          {
+            "term": "ضيائی تالیف (Photosynthesis)",
+            "definition": "وہ عمل جس کے ذریعے پودے سورج کی روشنی، پانی اور کاربن ڈائی آکسائیڈ سے خوراک (گلوکوز) بناتے ہیں۔"
+          },
+          {
+            "term": "خلوی تنفس (Cellular Respiration)",
+            "definition": "وہ عمل جس کے ذریعے خلیات گلوکوز کو توڑ کر قابلِ استعمال توانائی (ATP) جاری کرتے ہیں۔"
+          },
+          {
+            "term": "خود خور (Autotrophs)",
+            "definition": "وہ جاندار جو اپنی خوراک خود بناتے ہیں، جیسے کہ پودے (پروڈیوسرز)۔"
+          },
+          {
+            "term": "غیر خور (Heterotrophs)",
+            "definition": "وہ جاندار جو توانائی کے لیے دوسرے جانداروں کو کھاتے ہیں، جیسے کہ انسان (کنزیومرز)۔"
+          },
+          {
+            "term": "کلوروفیل (Chlorophyll)",
+            "definition": "پتوں میں پایا جانے والا سبز رنگ کا مادہ جو روشنی کی توانائی کو جذب کرتا ہے۔"
+          },
+          {
+            "term": "اسٹوما (Stomata)",
+            "definition": "پتوں کی سطح پر موجود چھوٹے سوراخ جن سے گیسوں کا تبادلہ ہوتا ہے۔"
+          },
+          {
+            "term": "مائٹوکونڈریا (Mitochondria)",
+            "definition": "خلیے کا وہ حصہ جہاں ہوائی تنفس کا عمل ہوتا ہے اور اے ٹی پی (ATP) بنتی ہے۔"
+          },
+          {
+            "term": "محدود کرنے والا عامل (Limiting Factor)",
+            "definition": "وہ عنصر جو سب سے کم مقدار میں ہو اور ضیائی تالیف کی رفتار کو سست کر دے۔"
+          }
+        ],
+        "topics": [
+          {
+            "title": "توانائی کا چکر اور جانداروں کی اقسام",
+            "points": [
+              "ہر خلیے کو بڑھنے اور مرمت کے لیے توانائی چاہیے۔",
+              "خود خور (autotrophs) اپنی خوراک خود بناتے ہیں۔",
+              "غیر خور (heterotrophs) خوراک کے لیے دوسروں پر انحصار کرتے ہیں۔"
+            ]
+          },
+          {
+            "title": "ضيائی تالیف (Photosynthesis) کے مراحل",
+            "points": [
+              "پتوں کے کلوروپلاسٹ میں ہوتی ہے۔",
+              "روشنی پر منحصر ردعمل میں پانی ٹوٹتا ہے اور آکسیجن بنتی ہے۔",
+              "کیلون سائیکل میں کاربن ڈائی آکسائیڈ سے گلوکوز تیار ہوتا ہے۔"
+            ]
+          },
+          {
+            "title": "ضيائی تالیف کو متاثر کرنے والے عوامل",
+            "points": [
+              "روشنی کی شدت (light intensity)",
+              "کاربن ڈائی آکسائیڈ کی مقدار",
+              "درجہ حرارت (temperature)"
+            ]
+          },
+          {
+            "title": "خلوی تنفس (Cellular Respiration)",
+            "points": [
+              "گلوکوز کو توڑ کر اے ٹی پی (ATP) بناتا ہے۔",
+              "ہوائی تنفس (aerobic respiration) میں آکسیجن استعمال ہوتی ہے۔",
+              "غیرا ہوائی تنفس (anaerobic respiration) آکسیجن کے بغیر ہوتا ہے اور لیکٹک ایسڈ بناتا ہے۔"
+            ]
+          },
+          {
+            "title": "ضيائی تالیف اور تنفس کا موازنہ",
+            "points": [
+              "ضيائی تالیف توانائی ذخیرہ کرتی ہے، تنفس توانائی خارج کرتی ہے۔",
+              "پودے دن کے وقت ضیائی تالیف اور رات کو صرف تنفس کرتے ہیں۔"
+            ]
+          }
+        ],
+        "revisionNotes": [
+          "ضيائی تالیف کا کیمیائی مساوات یاد رکھیں: 6CO2 + 6H2O -> C6H12O6 + 6O2",
+          "تنفس کا مساوات یاد رکھیں: C6H12O6 + 6O2 -> 6CO2 + 6H2O + توانائی",
+          "کلوروپلاسٹ (chloroplast) میں ضیائی تالیف ہوتی ہے اور مائٹوکونڈریا (mitochondria) میں تنفس ہوتا ہے۔",
+          "محدود کرنے والا عامل (limiting factor) وہ چیز ہے جو ضیائی تالیف کی رفتار کو روکتی ہے۔",
+          "ہوائی تنفس میں بہت زیادہ اے ٹی پی (36 سے 38 ATP) بنتی ہے جبکہ غیرا ہوائی تنفس میں صرف 2 ATP بنتی ہے۔",
+          "پتے اس لیے سبز نظر آتے ہیں کیونکہ کلوروفیل سبز روشنی کو منعکس (reflect) کرتا ہے۔",
+          "پودے دن اور رات دونوں وقت تنفس (respiration) کرتے ہیں۔"
+        ],
+        "coverage": 1
+      }
+    },
+    {
+      "name": "quiz-roman-easy",
+      "route": "quiz",
+      "status": 200,
+      "ms": 7525,
+      "response": {
+        "model": "gemini-flash-lite-latest",
+        "questions": [
+          {
+            "question": "Woh organisms jo apna khana khud banate hain, unhein kya kehte hain?",
+            "options": [
+              "Heterotrophs",
+              "Autotrophs",
+              "Consumers",
+              "Decomposers"
+            ],
+            "correctIndex": 1,
+            "explanation": "Organisms that make their own food are called autotrophs (producers).",
+            "sourceLabel": "Page 1"
+          },
+          {
+            "question": "Photosynthesis mein chlorophyll ka kya kaam hota hai?",
+            "options": [
+              "Leaves ko green color dena aur light absorb karna",
+              "Roots se pani absorb karna",
+              "Stomata ko open aur close karna",
+              "Carbon dioxide ko release karna"
+            ],
+            "correctIndex": 0,
+            "explanation": "Chlorophyll is the green pigment in chloroplasts that absorbs red and blue light and reflects green light, making leaves look green.",
+            "sourceLabel": "Page 2"
+          },
+          {
+            "question": "Human muscles mein hard exercise ke doran anaerobic respiration se kya produce hota hai?",
+            "options": [
+              "Ethanol",
+              "Oxygen",
+              "Lactic acid",
+              "Chlorophyll"
+            ],
+            "correctIndex": 2,
+            "explanation": "In human muscles during hard exercise, anaerobic respiration converts glucose into lactic acid, causing muscle fatigue.",
+            "sourceLabel": "Page 4"
+          }
+        ]
+      }
+    },
+    {
+      "name": "cards-en",
+      "route": "flashcards",
+      "status": 200,
+      "ms": 45861,
+      "response": {
+        "model": "gemini-3.5-flash-lite",
+        "cards": [
+          {
+            "front": "What is photosynthesis?",
+            "back": "A process where plants, algae, and some bacteria capture energy from sunlight and store it in sugar molecules.",
+            "sourceLabel": "Page 1"
+          },
+          {
+            "front": "What are autotrophs and heterotrophs?",
+            "back": "Autotrophs make their own food, while heterotrophs must eat other organisms to obtain energy.",
+            "sourceLabel": "Page 1"
+          },
+          {
+            "front": "What is the overall word equation for photosynthesis?",
+            "back": "Carbon dioxide + water -> glucose + oxygen, using light energy and chlorophyll.",
+            "sourceLabel": "Page 2"
+          },
+          {
+            "front": "Why do plant leaves appear green?",
+            "back": "Chlorophyll, the green pigment in chloroplasts, absorbs mainly red and blue light and reflects green light.",
+            "sourceLabel": "Page 2"
+          },
+          {
+            "front": "Where do the light-dependent reactions take place?",
+            "back": "In the thylakoid membranes of the chloroplast.",
+            "sourceLabel": "Page 3"
+          },
+          {
+            "front": "What is a limiting factor in photosynthesis?",
+            "back": "The factor that is in shortest supply and holds the rate of photosynthesis back.",
+            "sourceLabel": "Page 3"
+          },
+          {
+            "front": "How much ATP does aerobic respiration produce per glucose molecule?",
+            "back": "About 36-38 ATP molecules.",
+            "sourceLabel": "Page 4"
+          },
+          {
+            "front": "What does anaerobic respiration produce in human muscles?",
+            "back": "Lactic acid, which causes muscle fatigue, along with about 2 ATP per glucose molecule.",
+            "sourceLabel": "Page 4"
+          }
+        ]
+      }
+    }
+  ]
+}

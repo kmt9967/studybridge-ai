@@ -10,7 +10,22 @@ export class ApiError extends Error {
   }
 }
 
+/**
+ * POST to one of our API routes. Free-tier AI is sometimes briefly overloaded, so one automatic
+ * retry is made for transient provider errors (overload/quota/timeout) before showing an error.
+ */
 export async function callApi<T>(path: string, body: unknown): Promise<T> {
+  try {
+    return await callOnce<T>(path, body);
+  } catch (e) {
+    const transient = e instanceof ApiError && (e.code === "provider" || e.code === "rate_limited" || e.code === "timeout");
+    if (!transient) throw e;
+    await new Promise((r) => setTimeout(r, 4000));
+    return callOnce<T>(path, body);
+  }
+}
+
+async function callOnce<T>(path: string, body: unknown): Promise<T> {
   let res: Response;
   try {
     res = await fetch(path, {

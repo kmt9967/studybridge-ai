@@ -44,7 +44,7 @@ export function LangPicker({ showLevel = true }: { showLevel?: boolean }) {
         label="Explanation language"
         value={settings.lang}
         onChange={(lang) => setSettings({ ...settings, lang })}
-        options={(Object.keys(LANG_LABEL) as Lang[]).map((v) => ({ value: v, label: v === "ur" ? "اردو" : LANG_LABEL[v] }))}
+        options={(Object.keys(LANG_LABEL) as Lang[]).map((v) => ({ value: v, label: v === "ur" ? <span lang="ur" className="font-urdu text-[15px] leading-none">اردو</span> : LANG_LABEL[v] }))}
       />
       {showLevel && (
         <Segmented<Level>

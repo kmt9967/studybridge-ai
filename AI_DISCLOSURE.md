@@ -5,7 +5,7 @@ The rules allow AI tools if participants "explain which tools they used and iden
 ## 1. AI inside the product (runtime)
 | What | Details |
 |---|---|
-| Model provider | Google Gemini API (`gemini-2.5-flash` by default; fallbacks `gemini-flash-latest`, `gemini-2.5-flash-lite`) |
+| Model provider | Google Gemini API: `gemini-3.5-flash-lite` by default, with fallbacks `gemini-flash-lite-latest`, `gemini-3.8-flash` and `gemini-flash-latest` (verified live on 7 Dec 2026; `gemini-2.5-flash` had been retired and returned 404) |
 | Where it is called | Server-side Next.js API routes (`src/server/gemini.ts`), with the key in the `GEMINI_API_KEY` environment variable |
 | Used for | Document Q&A with citations, summaries and notes, quiz generation, flashcard generation, study plan generation, and translation into Urdu or Roman Urdu |
 | Not AI | Text extraction (PDF.js, Mammoth), retrieval (BM25 keyword ranking, written in code), scoring, flashcard progress, storage, and all validation |

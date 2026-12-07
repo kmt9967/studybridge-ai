@@ -18,7 +18,7 @@ const ChunksZ = z.array(ChunkZ).min(1).max(80).refine((cs) => cs.reduce((n, c) =
 
 const LANG_RULE: Record<z.infer<typeof LangZ>, string> = {
   en: "Write all learner-facing text in clear, simple English.",
-  ur: "Write all learner-facing text in Urdu using Urdu (Perso-Arabic) script. Keep standard scientific/technical terms understandable: write the Urdu term and, where helpful, the English term in brackets once, e.g. ضیائی تالیف (photosynthesis). Do not use Roman letters except for those bracketed English terms, formulas and numbers.",
+  ur: "Write all learner-facing text in Urdu using Urdu (Perso-Arabic) script. Keep standard scientific/technical terms understandable: write the Urdu term and, where helpful, the English term in brackets once, e.g. ضیائی تالیف (photosynthesis). Do not use Roman letters except for those bracketed English terms, formulas and numbers. Never use Devanagari (Hindi) script.",
   roman:
     "Write all learner-facing text in Roman Urdu (Urdu written with English letters, as Pakistani students text each other), e.g. 'Photosynthesis woh process hai jis mein plants sunlight se khana banate hain.' Keep technical terms in English.",
 };

@@ -6,8 +6,11 @@ An AI study assistant that turns difficult study material into explanations, sum
 
 Built for **Build Your First AI App 2026** (Devpost, by Yasir Insights).
 
-- **Live demo:** https://studybridge-ai-ten.vercel.app
-- **AI:** Google Gemini API (free tier), structured JSON output
+- **Live demo:** https://studybridge-ai-ten.vercel.app (no sign-up needed; click **Try the sample lesson**)
+- **Devpost:** https://devpost.com/software/studybridge-ai-tpxikq
+- **AI:** Google Gemini API (free tier, Gemini 3.5 Flash-Lite with automatic fallbacks), structured JSON output
+
+![StudyBridge AI cover](docs/brand/cover.png)
 - **Stack:** Next.js 16 · TypeScript · Tailwind CSS 4 · PDF.js · Mammoth · Zod
 
 ## The problem
@@ -28,14 +31,37 @@ Many students, including millions in Pakistan, study from English textbooks and 
 
 No fake data: if live AI is unavailable, the app shows a clear notice and error messages instead of mock answers.
 
+## Screenshots
+Demo video (2 min, real recording of the live app): [`docs/StudyBridge-AI-demo.mp4`](docs/StudyBridge-AI-demo.mp4)
+
+All screenshots are of the live production app with real Gemini responses (`docs/screenshots/`).
+
+| | |
+|---|---|
+| ![Dashboard](docs/screenshots/01-dashboard.png) Dashboard | ![Tutor](docs/screenshots/03-tutor-english.png) AI Tutor with verified citations |
+| ![Urdu](docs/screenshots/04-tutor-urdu.png) Urdu (right-to-left Nastaliq) | ![Roman Urdu](docs/screenshots/05-tutor-roman-urdu.png) Roman Urdu |
+| ![Summary](docs/screenshots/06-summary.png) Summaries & notes | ![Quiz](docs/screenshots/08-quiz-results.png) Quiz scoring and explanations |
+| ![Flashcards](docs/screenshots/10-flashcard-flipped.png) Flashcards | ![Planner](docs/screenshots/11-planner.png) Study planner |
+| ![Mobile](docs/screenshots/16-mobile-composite.png) Mobile | ![Dark](docs/screenshots/13-tutor-dark.png) Dark mode |
+
 ## How the AI is used
-- **Provider:** Google Gemini (`gemini-2.5-flash` by default, with fallbacks), called **server-side** from Next.js API routes.
+- **Provider:** Google Gemini, called **server-side** from Next.js API routes (`src/server/gemini.ts`). The key never reaches the browser.
+- **Models:** `gemini-3.5-flash-lite` by default, then `gemini-flash-lite-latest`, `gemini-3.8-flash` and `gemini-flash-latest`. You can override the order with `GEMINI_MODEL`.
+- **Resilience:**
+  - Overloaded models (503/429) are skipped for 60 s.
+  - If every model is overloaded, the server waits and tries one more pass, and the browser retries once.
+  - A retired model ID (404) triggers discovery of the currently available Flash models.
+  - The `X-AI-Model` response header shows which model answered.
 - **Structured output:** every feature requests JSON that matches a schema (`responseSchema`). The server then validates it:
   - quizzes need exactly 4 distinct options and one correct index;
   - plan dates are re-keyed to the real calendar;
   - citations must reference real passages and are checked word-for-word.
 - **Grounding:** the tutor is instructed to answer from the passages and cite them, to label general knowledge as such, and to say when the document does not cover the question.
 - **Prompt-injection defence:** document text is wrapped and declared *untrusted data*, so instructions inside uploaded files are ignored (tested with `tests/fixtures/prompt-injection.txt`).
+- **Urdu script check:** Urdu output is checked for stray Hindi or Bengali (Indic-script) letters. Common shared words are mapped back to Urdu script, and the request is regenerated once if any Indic letters remain.
+
+### Live API test
+`node tests/api-smoke.mjs [baseUrl]` sends 20 real requests to the deployed API: tutor answers in all 3 languages × 3 levels, general, off-topic, follow-up and prompt-injection questions, summaries, quizzes, flashcards and a plan. It saves the responses to `tests/evidence/`.
 
 See [`ARCHITECTURE.md`](ARCHITECTURE.md) for the diagram and design decisions.
 
@@ -44,7 +70,7 @@ See [`ARCHITECTURE.md`](ARCHITECTURE.md) for the diagram and design decisions.
 git clone https://github.com/kmt9967/studybridge-ai.git
 cd studybridge-ai
 npm install
-cp .env.example .env.local      # then put your free key from https://aistudio.google.com/apikey
+cp .env.example .env.local      # then set GEMINI_API_KEY to your free key from https://aistudio.google.com/apikey
 npm run dev                     # http://localhost:3000
 ```
 Without a key the app still runs: uploads, the library, saved results and flashcard study all work, and AI features show a clear "not configured" message.

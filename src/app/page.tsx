@@ -56,11 +56,12 @@ export default function Dashboard() {
       <AIBanner />
       <section className="relative mb-8 overflow-hidden rounded-3xl bg-gradient-to-br from-teal-800 via-teal-700 to-emerald-700 p-6 text-white shadow-lg sm:p-8">
         <div className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-amber-300/20 blur-3xl" />
-        <div className="relative max-w-2xl">
+        <div className="relative grid gap-8 lg:grid-cols-[minmax(0,1fr)_17rem] lg:items-center">
+        <div className="max-w-2xl">
           <p className="mb-3 inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">
             <Sparkles className="h-3.5 w-3.5" aria-hidden /> English · اردو · Roman Urdu
           </p>
-          <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">Understand your study material in the language you think in.</h1>
+          <h1 className="text-3xl font-extrabold tracking-[-0.01em] sm:text-4xl">Understand your study material in the language you think in.</h1>
           <p className="mt-3 text-teal-50/90">
             Upload your notes, then ask questions, get summaries, practise with quizzes and flashcards, and plan your revision. Explanations
             come in English, Urdu or Roman Urdu, at the level you need.
@@ -80,6 +81,20 @@ export default function Dashboard() {
               Upload my notes
             </Link>
           </div>
+        </div>
+        <ol aria-label="How it works" className="hidden space-y-3 rounded-2xl bg-white/10 p-5 text-sm ring-1 ring-white/20 backdrop-blur lg:block">
+          <li className="text-xs font-bold uppercase tracking-wide text-amber-200">How it works</li>
+          {[
+            ["1", "Pick the sample lesson or upload a PDF, DOCX or TXT"],
+            ["2", "Choose English, اردو or Roman Urdu and your level"],
+            ["3", "Ask questions, then revise with summaries, quizzes and flashcards"],
+          ].map(([n, t]) => (
+            <li key={n} className="flex gap-3">
+              <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-amber-300 text-xs font-extrabold text-teal-900">{n}</span>
+              <span className="text-teal-50">{t}</span>
+            </li>
+          ))}
+        </ol>
         </div>
       </section>
 

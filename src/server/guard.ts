@@ -1,5 +1,6 @@
 import "server-only";
-import { AIError } from "./gemini";
+import { AIError, primaryModel } from "./gemini";
+import { fixUrduScript, hasIndicScript } from "./script";
 
 /**
  * Best-effort abuse protection for the public demo.
@@ -93,8 +94,18 @@ export function handler(fn: (body: unknown) => Promise<unknown>) {
       checkOrigin(req);
       const body = await readJson(req);
       rateLimit(req);
-      const out = await fn(body);
-      return Response.json(out, { headers: { "Cache-Control": "no-store" } });
+      let out = await fn(body);
+      if ((body as { lang?: unknown })?.lang === "ur") {
+        out = fixUrduScript(out);
+        // Small models occasionally mix in Hindi/Bengali letters; regenerate once if any remain.
+        if (hasIndicScript(out)) {
+          console.warn("[script] Indic characters in Urdu output, regenerating once");
+          const retry = fixUrduScript(await fn(body));
+          if (!hasIndicScript(retry)) out = retry;
+        }
+      }
+      // primaryModel() is the model that just answered on this instance (diagnostic header).
+      return Response.json(out, { headers: { "Cache-Control": "no-store", "X-AI-Model": primaryModel() } });
     } catch (e) {
       return errorResponse(e);
     }
