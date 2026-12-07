@@ -6,7 +6,7 @@ An AI study assistant that turns difficult study material into explanations, sum
 
 Built for **Build Your First AI App 2026** (Devpost, by Yasir Insights).
 
-- **Live demo:** _see `DEPLOYMENT.md` (URL added after deployment)_
+- **Live demo:** https://studybridge-ai-ten.vercel.app
 - **AI:** Google Gemini API (free tier), structured JSON output
 - **Stack:** Next.js 16 · TypeScript · Tailwind CSS 4 · PDF.js · Mammoth · Zod
 
