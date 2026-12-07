@@ -93,12 +93,12 @@ export default function Dashboard() {
         ))}
       </section>
 
-      <div className="grid gap-6 lg:grid-cols-3">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
         <section className="lg:col-span-2" aria-labelledby="tools-h">
           <h2 id="tools-h" className="mb-3 text-lg font-bold text-slate-900 dark:text-white">
             Learning tools
           </h2>
-          <div className="grid gap-4 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             {TOOLS.map(({ href, title, desc, icon: Icon }) => (
               <Link
                 key={href}

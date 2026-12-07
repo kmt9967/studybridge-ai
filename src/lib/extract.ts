@@ -135,11 +135,11 @@ function extractTxt(text: string) {
   const units: { label: string; text: string }[] = [];
   let buf = "";
   for (const b of blocks) {
-    buf += (buf ? "\n\n" : "") + b;
-    if (buf.length > TARGET_CHUNK) {
+    if (buf && buf.length + b.length > TARGET_CHUNK) {
       units.push({ label: `Section ${units.length + 1}`, text: buf });
       buf = "";
     }
+    buf += (buf ? "\n\n" : "") + b;
   }
   if (buf) units.push({ label: `Section ${units.length + 1}`, text: buf });
   return units;

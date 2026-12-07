@@ -90,7 +90,7 @@ export default function PlannerPage() {
       <AIBanner />
 
       <Card className="mb-6">
-        <div className="grid gap-5 md:grid-cols-2">
+        <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
           <label className="block">
             <span className="mb-1.5 block text-sm font-semibold">Exam date</span>
             <input
@@ -193,7 +193,7 @@ export default function PlannerPage() {
             </div>
           </Card>
 
-          <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
             {plan.days.map((d) => {
               const mins = d.tasks.reduce((n, t) => n + t.minutes, 0);
               const isToday = d.date === today;

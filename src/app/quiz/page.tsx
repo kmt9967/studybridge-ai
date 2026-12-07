@@ -192,7 +192,7 @@ export default function QuizPage() {
                           <span className="me-2 text-teal-700 dark:text-teal-400">{qi + 1}.</span>
                           {q.question}
                         </p>
-                        <div role="radiogroup" aria-label={`Question ${qi + 1}`} className="grid gap-2 sm:grid-cols-2">
+                        <div role="radiogroup" aria-label={`Question ${qi + 1}`} className="grid grid-cols-1 gap-2 sm:grid-cols-2">
                           {q.options.map((opt, oi) => {
                             const isCorrect = oi === q.correctIndex;
                             const isChosen = chosen === oi;

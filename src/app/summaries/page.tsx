@@ -171,7 +171,7 @@ export default function SummariesPage() {
                 {tab === "takeaways" && <RichText text={r.keyTakeaways.map((t) => `- ${t}`).join("\n")} lang={lang} />}
                 {tab === "terms" && (
                   <LangText lang={lang}>
-                    <dl className="grid gap-3 sm:grid-cols-2">
+                    <dl className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                       {r.definitions.map((d) => (
                         <div key={d.term} className="rounded-xl bg-slate-50 p-3 dark:bg-slate-800/60">
                           <dt className="font-bold text-teal-800 dark:text-teal-300">{d.term}</dt>

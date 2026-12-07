@@ -13,7 +13,7 @@ export default function AboutPage() {
     <>
       <PageHeader title="About & Privacy" subtitle="How StudyBridge AI works, what is sent to the AI provider, and how it was built." icon={<Info className="h-5 w-5" />} />
 
-      <div className="grid gap-6 lg:grid-cols-2">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
         <Card>
           <h2 className="mb-2 flex items-center gap-2 font-bold text-slate-900 dark:text-white">
             <Bot className="h-4 w-4 text-teal-600" aria-hidden /> How the AI works
