@@ -30,7 +30,7 @@ For local testing, add a line `GEMINI_API_KEY=...` to `.env.local`. That file is
 
 ## Current production status (7 Dec 2026, about 18:45 PKT)
 - `GET /api/status` → `{"aiConfigured":true,"provider":"Google Gemini","model":"gemini-3.5-flash-lite"}` (the model shown is the last one that answered on that instance).
-- The latest code is deployed with `vercel deploy --prod` from commit `HEAD` of `main` (see `git log`); the production alias is `studybridge-ai-ten.vercel.app`.
+- The latest code is deployed with `vercel deploy --prod` from the latest commit on `master` (see `git log`); the production alias is `studybridge-ai-ten.vercel.app`.
 - Live AI verified by `tests/api-smoke.mjs` (evidence in `tests/evidence/`) and in the browser (see `TEST_REPORT.md`).
 - Server logs (`npx vercel logs --deployment studybridge-ai-ten.vercel.app --scope teqprotech`) show the model used for each request (`[gemini] ok model=…`) and any provider status codes. Provider error bodies are logged on the server only and never sent to the browser.
 
